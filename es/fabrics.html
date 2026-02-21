@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telas Premium | Divangastore</title>
+    <meta name="description" content="Auténticas telas Ankara, Kente y Mudcloth de maestros artesanos de toda África.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav" class="scrolled">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html">DIVANGASTORE</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="bags.html">Bolsos</a></li>
+                <li><a href="fabrics.html" class="active">Telas</a></li>
+                <li><a href="accessories.html">Accesorios</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="translate-wrapper">
+                    <a href="../fabrics.html">EN</a> | <a href="fabrics.html" class="active">ES</a>
+                </div>
+                <a href="index.html" class="btn btn-outline-dark">← Inicio</a>
+                <button id="cart-btn"><span class="cart-text">Carrito</span><span id="cart-count">0</span></button>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <header class="page-hero">
+        <div class="container">
+            <span class="page-label">La Colección</span>
+            <h1>Telas Premium</h1>
+            <p>Ankara, Kente y Mudcloth auténticos de maestros tejedores.</p>
+        </div>
+    </header>
+
+    <section class="collection-section section">
+        <div class="container">
+            <div class="collection-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="ankara">Ankara</button>
+                <button class="filter-btn" data-filter="kente">Kente</button>
+                <button class="filter-btn" data-filter="mudcloth">Mudcloth</button>
+            </div>
+            <div class="product-grid collection-grid">
+                <div class="product-item" data-category="ankara">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Estampado Ankara Audaz — 6 Yardas">
+                        <div class="product-badges"><span class="badge">Más Vendido</span></div>
+                        <button class="add-to-cart" data-name="Estampado Ankara Audaz — 6 Yardas" data-price="75">Añadir
+                            al Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Estampado Ankara Audaz — 6 Yardas</h4><span class="price">$75.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="kente">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Tela de Tiras Kente Real">
+                        <button class="add-to-cart" data-name="Tela de Tiras Kente Real" data-price="130">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tela de Tiras Kente Real</h4><span class="price">$130.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="mudcloth">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Panel de Mudcloth Bogolan">
+                        <div class="product-badges"><span class="badge new">Nuevo</span></div>
+                        <button class="add-to-cart" data-name="Panel de Mudcloth Bogolan" data-price="95">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Panel de Mudcloth Bogolan</h4><span class="price">$95.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="ankara">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Ankara Floral — 6 Yardas">
+                        <button class="add-to-cart" data-name="Ankara Floral — 6 Yardas" data-price="68">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Ankara Floral — 6 Yardas</h4><span class="price">$68.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="kente">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Tela Kente Ceremonial">
+                        <button class="add-to-cart" data-name="Tela Kente Ceremonial" data-price="185">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tela Kente Ceremonial</h4><span class="price">$185.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="mudcloth">
+                    <div class="product-img">
+                        <img src="../assets/fabrics.png" alt="Tela Mudcloth Geométrica">
+                        <button class="add-to-cart" data-name="Tela Mudcloth Geométrica" data-price="110">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tela Mudcloth Geométrica</h4><span class="price">$110.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">DIVANGASTORE</a>
+                <p>Celebrando la fusión de la tradición y el lujo contemporáneo.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Comprar</h5>
+                <ul>
+                    <li><a href="bags.html">Bolsos</a></li>
+                    <li><a href="fabrics.html">Telas</a></li>
+                    <li><a href="accessories.html">Accesorios</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>Soporte</h5>
+                <ul>
+                    <li><a href="#">Envío</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Contáctenos</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h5>Únete al Círculo</h5>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <button type="submit">Unirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divangastore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/collection.js"></script>
+</body>
+
+</html>

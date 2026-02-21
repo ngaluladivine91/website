@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accesorios Modernos | Divangastore</title>
+    <meta name="description"
+        content="Accesorios de lujo inspirados en África curados para el estilo de vida contemporáneo.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav" class="scrolled">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html">DIVANGASTORE</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="bags.html">Bolsos</a></li>
+                <li><a href="fabrics.html">Telas</a></li>
+                <li><a href="accessories.html" class="active">Accesorios</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="translate-wrapper">
+                    <a href="../accessories.html">EN</a> | <a href="accessories.html" class="active">ES</a>
+                </div>
+                <a href="index.html" class="btn btn-outline-dark">← Inicio</a>
+                <button id="cart-btn"><span class="cart-text">Carrito</span><span id="cart-count">0</span></button>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <header class="page-hero">
+        <div class="container">
+            <span class="page-label">La Colección</span>
+            <h1>Accesorios</h1>
+            <p>Pequeños lujos, gran impacto. Curado con intención.</p>
+        </div>
+    </header>
+
+    <section class="collection-section section">
+        <div class="container">
+            <div class="collection-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="scarf">Bufandas</button>
+                <button class="filter-btn" data-filter="wallet">Carteras</button>
+                <button class="filter-btn" data-filter="earrings">Pendientes</button>
+            </div>
+
+            <div class="product-grid collection-grid">
+                <div class="product-item" data-category="scarf">
+                    <div class="product-img">
+                        <img src="../assets/accessories.png" alt="Bufanda de Seda Ankara">
+                        <div class="product-badges"><span class="badge">Más Vendido</span></div>
+                        <button class="add-to-cart" data-name="Bufanda de Seda Ankara" data-price="85">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Bufanda de Seda Ankara</h4><span class="price">$85.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="wallet">
+                    <div class="product-img">
+                        <img src="../assets/accessories.png" alt="Cartera de Cuero">
+                        <div class="product-badges"><span class="badge new">Nuevo</span></div>
+                        <button class="add-to-cart" data-name="Cartera de Cuero" data-price="60">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Cartera de Cuero</h4><span class="price">$60.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="scarf">
+                    <div class="product-img">
+                        <img src="../assets/accessories.png" alt="Turbante Kente">
+                        <button class="add-to-cart" data-name="Turbante Kente" data-price="55">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Turbante Kente</h4><span class="price">$55.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="wallet">
+                    <div class="product-img">
+                        <img src="../assets/accessories.png" alt="Estuche con Cremallera Ankara">
+                        <button class="add-to-cart" data-name="Estuche con Cremallera Ankara" data-price="45">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Estuche con Cremallera Ankara</h4><span class="price">$45.00</span>
+                    </div>
+                </div>
+
+                <!-- Sección de Pendientes -->
+                <div class="product-item" data-category="earrings">
+                    <div class="product-img">
+                        <img src="../assets/earrings.png" alt="Pendientes de Tela Artesanales">
+                        <div class="product-badges"><span class="badge">Hecho a mano</span></div>
+                        <button class="add-to-cart" data-name="Pendientes de Tela Artesanales" data-price="35">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Pendientes de Tela Artesanales</h4><span class="price">$35.00</span>
+                    </div>
+                </div>
+
+                <div class="product-item" data-category="earrings">
+                    <div class="product-img">
+                        <img src="../assets/earrings.png" alt="Pendientes de Aro Ankara">
+                        <button class="add-to-cart" data-name="Pendientes de Aro Ankara" data-price="25">Añadir al
+                            Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Pendientes de Aro Ankara</h4><span class="price">$25.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">DIVANGASTORE</a>
+                <p>Celebrando la fusión de la tradición y el lujo contemporáneo.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Comprar</h5>
+                <ul>
+                    <li><a href="bags.html">Bolsos</a></li>
+                    <li><a href="fabrics.html">Telas</a></li>
+                    <li><a href="accessories.html">Accesorios</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>Soporte</h5>
+                <ul>
+                    <li><a href="#">Envío</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Contáctenos</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h5>Únete al Círculo</h5>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <button type="submit">Unirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divangastore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/collection.js"></script>
+</body>
+
+</html>

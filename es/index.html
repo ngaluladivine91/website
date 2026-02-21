@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divangastore | Herencia Africana, Elegancia Moderna</title>
+    <meta name="description"
+        content="Descubra accesorios africanos artesanales, telas y bolsos. Piezas hechas a mano que combinan cuero de primera calidad y telas vibrantes de herencia.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="index.html">DIVANGASTORE</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="bags.html">Bolsos</a></li>
+                <li><a href="fabrics.html">Telas</a></li>
+                <li><a href="accessories.html">Accesorios</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="translate-wrapper">
+                    <a href="../index.html">EN</a> | <a href="index.html" class="active">ES</a>
+                </div>
+                <button id="search-btn" aria-label="Buscar"><i class="icon-search"></i></button>
+                <button id="cart-btn" aria-label="Carrito">
+                    <span class="cart-text">Carrito</span>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-image-container">
+            <img src="../assets/hero.png" alt="Elegancia en la Moda Africana" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="fade-in">Herencia Africana<br><span class="accent">Mezcla Moderna</span></h1>
+            <p class="fade-in-delayed">Descubra bolsos artesanales y telas auténticas, meticulosamente hechos a mano
+                para combinar la tradición con el estilo contemporáneo.</p>
+            <div class="hero-btns fade-in-delayed">
+                <a href="#collections" class="btn btn-primary">Ver Colecciones</a>
+                <a href="#impact" class="btn btn-outline">Nuestro Propósito</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section id="collections" class="categories section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Las Colecciones</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="category-grid">
+                <!-- Bags -->
+                <a href="bags.html" class="category-card" id="bags">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/bags.png" alt="Bolsos Artesanales">
+                        <div class="card-overlay">
+                            <span class="view-all">Ver Colección</span>
+                        </div>
+                    </div>
+                    <h3>Bolsos Artesanales</h3>
+                    <p>Cuero forrado a mano y totes de telas vibrantes.</p>
+                </a>
+                <!-- Fabrics -->
+                <a href="fabrics.html" class="category-card" id="fabrics">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/fabrics.png" alt="Telas Africanas">
+                        <div class="card-overlay">
+                            <span class="view-all">Ver Colección</span>
+                        </div>
+                    </div>
+                    <h3>Telas Premium</h3>
+                    <p>Ankara, Kente y Mudcloth auténticos.</p>
+                </a>
+                <!-- Accessories -->
+                <a href="accessories.html" class="category-card" id="accessories">
+                    <div class="card-img-wrapper">
+                        <img src="../assets/accessories.png" alt="Accesorios Modernos">
+                        <div class="card-overlay">
+                            <span class="view-all">Ver Colección</span>
+                        </div>
+                    </div>
+                    <h3>Accesorios</h3>
+                    <p>Elegancia en cada detalle.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section section">
+        <div class="container">
+            <div class="impact-grid">
+                <div class="impact-content">
+                    <h2 class="playfair">Elegancia con Propósito</h2>
+                    <p>En Divangastore, cada pieza cuenta una historia. Cuando compras con nosotros, no solo estás
+                        adquiriendo productos artesanales; estás empoderando a las manos que los crean. Cada compra
+                        apoya directamente a
+                        maestros artesanos en toda África, asegurando la preservación de las técnicas de tejido
+                        tradicionales y proporcionando ingresos sostenibles para las familias en nuestras comunidades de
+                        fabricantes de telas.</p>
+                    <div class="impact-stats">
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Abastecimiento Auténtico</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Directo</span>
+                            <span class="stat-label">Impacto para Artesanos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Selecciones Curadas</h2>
+                <p>Esenciales seleccionados para su guardarropa.</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 2 -->
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="../assets/bags.png" alt="Tote de Cuero Forrado con Tela">
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tote de Cuero Forrado con Tela</h4>
+                        <span class="price">$220.00</span>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="../assets/earrings.png" alt="Pendientes de Tela Artesanales">
+                        <button class="add-to-cart">Añadir al Carrito</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Pendientes de Tela Artesanales</h4>
+                        <span class="price">$35.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">DIVANGASTORE</a>
+                <p>Celebrando la unión de la tradición y la artesanía hecha a mano.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Comprar</h5>
+                <ul>
+                    <li><a href="#">Novedades</a></li>
+                    <li><a href="#">Más Vendidos</a></li>
+                    <li><a href="#">Tarjetas de Regalo</a></li>
+                    <li><a href="bags.html">Bolsos</a></li>
+                    <li><a href="fabrics.html">Telas</a></li>
+                    <li><a href="accessories.html">Accesorios</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>Soporte</h5>
+                <ul>
+                    <li><a href="#">Envío</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Contáctenos</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h5>Únete al Círculo</h5>
+                <p>Suscríbase para adelantos exclusivos y ofertas.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <button type="submit">Unirse</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divangastore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

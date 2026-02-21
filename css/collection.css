@@ -1,0 +1,201 @@
+/* === Collection Page Styles === */
+
+/* Nav adjustments for inner pages */
+#main-nav.scrolled {
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+#main-nav.scrolled .logo a,
+#main-nav.scrolled .nav-links a {
+    color: var(--primary);
+}
+
+#main-nav.scrolled #cart-btn {
+    color: var(--primary);
+}
+
+.btn-outline-dark {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    padding: 8px 20px;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: var(--transition);
+}
+
+.btn-outline-dark:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.nav-links a.active {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* Page Hero */
+.page-hero {
+    height: 60vh;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 60px;
+    color: white;
+}
+
+.page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.2) 60%);
+}
+
+.page-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.page-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 10px;
+}
+
+.page-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 12px;
+}
+
+.page-hero p {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    font-weight: 300;
+    max-width: 480px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.breadcrumb a {
+    color: var(--text-light);
+}
+
+.breadcrumb a:hover {
+    color: var(--accent);
+}
+
+.breadcrumb span {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+/* Filters */
+.collection-section {
+    padding-top: 60px;
+}
+
+.collection-filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    padding: 10px 24px;
+    border: 1px solid #ddd;
+    background: transparent;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    transition: var(--transition);
+    color: var(--text-light);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+/* Product badges */
+.product-badges {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    display: flex;
+    gap: 6px;
+}
+
+.badge {
+    background: var(--primary);
+    color: white;
+    font-size: 0.65rem;
+    padding: 4px 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.badge.new {
+    background: var(--accent);
+}
+
+/* Fade-out for filtered items */
+.product-item.hidden {
+    display: none;
+}
+
+/* Scroll-reveal for collection grid */
+.collection-grid .product-item {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: slideIn 0.5s forwards;
+}
+
+.collection-grid .product-item:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.collection-grid .product-item:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.collection-grid .product-item:nth-child(3) {
+    animation-delay: 0.25s;
+}
+
+.collection-grid .product-item:nth-child(4) {
+    animation-delay: 0.35s;
+}
+
+.collection-grid .product-item:nth-child(5) {
+    animation-delay: 0.45s;
+}
+
+.collection-grid .product-item:nth-child(6) {
+    animation-delay: 0.55s;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

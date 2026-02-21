@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divangastore | African Heritage, Modern Elegance</title>
+    <meta name="description"
+        content="Discover artisanal African accessories, fabrics, and bags. Handcrafted pieces combining premium leather and vibrant heritage fabrics.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="container nav-wrapper">
+            <div class="logo">
+                <a href="#">DIVANGASTORE</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="bags.html">Bags</a></li>
+                <li><a href="fabrics.html">Fabrics</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="translate-wrapper">
+                    <a href="index.html" class="active">EN</a> | <a href="es/index.html">ES</a>
+                </div>
+                <button id="search-btn" aria-label="Search"><i class="icon-search"></i></button>
+                <button id="cart-btn" aria-label="Cart">
+                    <span class="cart-text">Cart</span>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-image-container">
+            <img src="assets/hero.png" alt="Elegance in African Fashion" class="hero-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="fade-in">Where Heritage<br><span class="accent">Meets Modernity</span></h1>
+            <p class="fade-in-delayed">Discover artisanal bags and authentic fabrics, meticulously handcrafted to blend
+                tradition with contemporary style.</p>
+            <div class="hero-btns fade-in-delayed">
+                <a href="#collections" class="btn btn-primary">Discover the Collection</a>
+                <a href="#impact" class="btn btn-outline">Our Purpose</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Categories Section -->
+    <section id="collections" class="categories section">
+        <div class="container">
+            <div class="section-header">
+                <h2>The Collections</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="category-grid">
+                <!-- Bags -->
+                <a href="bags.html" class="category-card" id="bags">
+                    <div class="card-img-wrapper">
+                        <img src="assets/bags.png" alt="Artisanal Bags">
+                        <div class="card-overlay">
+                            <span class="view-all">View Collection</span>
+                        </div>
+                    </div>
+                    <h3>Artisanal Bags</h3>
+                    <p>Hand-covered leather and vibrant fabric totes.</p>
+                </a>
+                <!-- Fabrics -->
+                <a href="fabrics.html" class="category-card" id="fabrics">
+                    <div class="card-img-wrapper">
+                        <img src="assets/fabrics.png" alt="African Fabrics">
+                        <div class="card-overlay">
+                            <span class="view-all">View Collection</span>
+                        </div>
+                    </div>
+                    <h3>Premium Fabrics</h3>
+                    <p>Authentic Ankara, Kente, and Mudcloth.</p>
+                </a>
+                <!-- Accessories -->
+                <a href="accessories.html" class="category-card" id="accessories">
+                    <div class="card-img-wrapper">
+                        <img src="assets/accessories.png" alt="Modern Accessories">
+                        <div class="card-overlay">
+                            <span class="view-all">View Collection</span>
+                        </div>
+                    </div>
+                    <h3>Accessories</h3>
+                    <p>Elegance in every detail.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section section">
+        <div class="container">
+            <div class="impact-grid">
+                <div class="impact-content">
+                    <h2 class="playfair">Elegance with Purpose</h2>
+                    <p>At Divangastore, every piece tells a story. When you shop with us, you are not just acquiring
+                        handcrafted goods; you are empowering the hands that create them. Every purchase directly
+                        supports master
+                        artisans across Africa, ensuring the preservation of traditional weaving techniques and
+                        providing sustainable income for families in our fabric-making communities.</p>
+                    <div class="impact-stats">
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Authentic Sourcing</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Direct</span>
+                            <span class="stat-label">Impact for Artisans</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2>Curated Picks</h2>
+                <p>Selected essentials for your wardrobe.</p>
+            </div>
+            <div class="product-grid">
+
+                <!-- Product 2 -->
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="assets/bags.png" alt="Fabric-Covered Leather Tote">
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Fabric-Covered Leather Tote</h4>
+                        <span class="price">$220.00</span>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-item">
+                    <div class="product-img">
+                        <img src="assets/earrings.png" alt="Fabric Dangle Earrings">
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Fabric Dangle Earrings</h4>
+                        <span class="price">$35.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">DIVANGASTORE</a>
+                <p>Celebrating the fusion of tradition and artisanal craftsmanship.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Shop</h5>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                    <li><a href="bags.html">Bags</a></li>
+                    <li><a href="fabrics.html">Fabrics</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h5>Join the Circle</h5>
+                <p>Subscribe for exclusive previews and offers.</p>
+                <form id="newsletter-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divangastore. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

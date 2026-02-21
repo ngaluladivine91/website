@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewelry | Divangastore</title>
+    <meta name="description"
+        content="Handcrafted African gold jewelry — bold statement necklaces, rings, earrings, and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/collection.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav" class="scrolled">
+        <div class="container nav-wrapper">
+            <div class="logo"><a href="index.html">DIVANGASTORE</a></div>
+            <ul class="nav-links">
+                <li><a href="bags.html">Bags</a></li>
+                <li><a href="fabrics.html">Fabrics</a></li>
+                <li><a href="accessories.html">Accessories</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="btn btn-outline-dark">← Home</a>
+                <button id="cart-btn"><span class="cart-text">Cart</span><span id="cart-count">0</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero" style="background-image: url('assets/jewelry.png');">
+        <div class="page-hero-overlay"></div>
+        <div class="container page-hero-content">
+            <span class="page-label">The Collection</span>
+            <h1>Jewelry</h1>
+            <p>Bold, handcrafted gold pieces inspired by African heritage.</p>
+        </div>
+    </section>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> / <span>Jewelry</span>
+        </div>
+    </div>
+
+    <!-- Products -->
+    <section class="collection-section section">
+        <div class="container">
+            <div class="collection-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="necklace">Necklaces</button>
+                <button class="filter-btn" data-filter="earring">Earrings</button>
+                <button class="filter-btn" data-filter="ring">Rings</button>
+            </div>
+            <div class="product-grid collection-grid">
+                <div class="product-item" data-category="necklace">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Adinkra Statement Necklace">
+                        <div class="product-badges"><span class="badge">Bestseller</span></div>
+                        <button class="add-to-cart" data-name="Adinkra Statement Necklace" data-price="210">Add to
+                            Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Adinkra Statement Necklace</h4>
+                        <span class="price">$210.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="earring">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Gold Hoop Earrings">
+                        <button class="add-to-cart" data-name="Gold Hoop Earrings" data-price="95">Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Gold Hoop Earrings</h4>
+                        <span class="price">$95.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="ring">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Tribal Signet Ring">
+                        <div class="product-badges"><span class="badge new">New</span></div>
+                        <button class="add-to-cart" data-name="Tribal Signet Ring" data-price="145">Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Tribal Signet Ring</h4>
+                        <span class="price">$145.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="necklace">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Heritage Collar Necklace">
+                        <button class="add-to-cart" data-name="Heritage Collar Necklace" data-price="285">Add to
+                            Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Heritage Collar Necklace</h4>
+                        <span class="price">$285.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="earring">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Geometric Drop Earrings">
+                        <button class="add-to-cart" data-name="Geometric Drop Earrings" data-price="120">Add to
+                            Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Geometric Drop Earrings</h4>
+                        <span class="price">$120.00</span>
+                    </div>
+                </div>
+                <div class="product-item" data-category="ring">
+                    <div class="product-img">
+                        <img src="assets/jewelry.png" alt="Kente Bangle Set">
+                        <button class="add-to-cart" data-name="Kente Bangle Set" data-price="175">Add to Cart</button>
+                    </div>
+                    <div class="product-info">
+                        <h4>Kente Bangle Set</h4>
+                        <span class="price">$175.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">DIVANGASTORE</a>
+                <p>Celebrating the fusion of tradition and contemporary luxury.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Shop</h5>
+                <ul>
+                    <li><a href="bags.html">Bags</a></li>
+                    <li><a href="fabrics.html">Fabrics</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h5>Support</h5>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h5>Join the Circle</h5>
+                <p>Subscribe for exclusive previews and offers.</p>
+                <form id="newsletter-form"><input type="email" placeholder="Email Address" required><button
+                        type="submit">Join</button></form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divangastore. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/collection.js"></script>
+</body>
+
+</html>
